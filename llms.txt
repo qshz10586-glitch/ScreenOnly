@@ -1,0 +1,12 @@
+# ScreenOnly
+
+> Turn off the display without putting a Windows PC to sleep. 只关屏幕，保持后台运行。
+
+Windows 10/11, .NET Framework 4.8, Simplified Chinese UI, MIT license. Read-only: `ScreenOnly.exe --status`. `--enable` installs a per-user logon entry and holds power requests. `--disable` removes it. Automatic monitor-off pauses on battery. Manual sleep and lid actions still apply.
+
+## Reference
+
+- [Bilingual usage guide](https://github.com/qshz10586-glitch/ScreenOnly/blob/main/README.md)
+- [Agent notes and safe tests](https://github.com/qshz10586-glitch/ScreenOnly/blob/main/AGENTS.md)
+- [C# source](https://github.com/qshz10586-glitch/ScreenOnly/tree/main/src)
+- [Releases and SHA-256 checksums](https://github.com/qshz10586-glitch/ScreenOnly/releases/latest)
