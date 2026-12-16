@@ -8,6 +8,8 @@
 
 ![ScreenOnly 自动息屏开关和当前保护状态](docs/preview.png)
 
+**[Classic 原版脚本与使用说明](classic/README.md)** · 登录启动、空闲负载判断、临时显示超时与可选双栏面板。下载带有 `Classic` 的压缩包即可查看完整脚本。下面介绍通用版 `ScreenOnly.exe`，两种版本任选其一。
+
 ## 上手只需两步
 
 1. 把 `ScreenOnly.exe` 放在打算长期保留的目录，双击打开，点 **开启自动息屏**。它会登记当前用户的登录启动项。关闭窗口后，守护进程仍会运行。
@@ -51,6 +53,8 @@
 如果同时使用 [QuietCPU](https://github.com/qshz10586-glitch/QuietCPU)，可以把两个源码目录并排放置，执行 `.\build.ps1 -QuietSource ..\QuietCPU`。会额外生成 `bin\DeskPanel.exe`，保留同目录下的 `ScreenOnly.exe` 即可用一个面板独立控制两项功能。无需其他仓库即可单独构建 ScreenOnly。
 
 ## English guide
+
+[Classic Windows PowerShell edition](classic/README.md) · Run `panel.ps1 -Test` and `sim-sleep-watchdog.ps1 -DryRun` for read-only inspection. Classic uses an AC power guard and can temporarily change the display timeout. Never enable it during a smoke test.
 
 **Turn off the monitor without putting a Windows PC to sleep.** ScreenOnly is a small Windows 10/11 utility for unattended downloads, remote desktop access and long builds. It holds system and execution power requests while the worker runs. On AC power it asks Windows to switch off the display after 15 seconds of inactivity plus three quiet samples. Detected full-screen activity or audio defers the request. Keyboard or mouse input wakes the display.
 

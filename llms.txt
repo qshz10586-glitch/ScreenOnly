@@ -10,3 +10,7 @@ Windows 10/11, .NET Framework 4.8, Simplified Chinese UI, MIT license. Read-only
 - [Agent notes and safe tests](https://github.com/qshz10586-glitch/ScreenOnly/blob/main/AGENTS.md)
 - [C# source](https://github.com/qshz10586-glitch/ScreenOnly/tree/main/src)
 - [Releases and SHA-256 checksums](https://github.com/qshz10586-glitch/ScreenOnly/releases/latest)
+
+## Classic PowerShell edition
+
+[Usage and constraints](https://github.com/qshz10586-glitch/ScreenOnly/tree/main/classic). Run `panel.ps1 -Test` and `sim-sleep-watchdog.ps1 -DryRun` for read-only inspection. Classic uses an AC power guard and can temporarily change the display timeout. Never enable it during a smoke test. Build the optional fast helper with `classic\build-fast.ps1`. Keep local paths, settings and logs out of published files.

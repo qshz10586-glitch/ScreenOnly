@@ -1,0 +1,7 @@
+fast/
+*.json
+*.log
+*.txt
+*.opt-in
+profiles/
+.watchdog.lock
